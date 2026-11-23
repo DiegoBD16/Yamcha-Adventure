@@ -1,0 +1,1295 @@
+fileFormatVersion: 2
+guid: f1489860fdad53a4381b2e8b08619d99
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7086509620455448451
+    second: Vegeta sprite sheet_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 2855
+        width: 43
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d706d5fcb09a7ad90800000000000000
+      internalID: -7086509620455448451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 2856
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d262674a39ae744bbaaa245ddd49fc1
+      internalID: 1841986840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2847
+        width: 36
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e54da7de315f4a44e83a74ce060b4056
+      internalID: 80527027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_3
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2851
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d05c49455514a634092032ba4217cf4e
+      internalID: 628642312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_4
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2851
+        width: 37
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97fe88fe88a9dc74d852c0aa1ccdcf94
+      internalID: 1308166581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 2851
+        width: 38
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4079efbcddf5e844a98ea83798b5f068
+      internalID: -1687373942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_6
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2845
+        width: 43
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 295e49eee84406f41a7945f3b956a2c2
+      internalID: -80108374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_7
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 2852
+        width: 39
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40db58d188b4cae429e91f569484ddff
+      internalID: -1275388977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_8
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 2851
+        width: 46
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcbfde724bd8f8341a3ccc2187926b92
+      internalID: 119419646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_9
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 2786
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf4afff8e5a680344870128e82cec387
+      internalID: -718575747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_10
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 2781
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a95b4a44d892864381bff8771389da1
+      internalID: -1480379789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 2780
+        width: 85
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58337ce9bf77cc4ba9d455ba707fb7e
+      internalID: -314318514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_12
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 2790
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df1ee8707f09bd9459f849fa9cf5c8dc
+      internalID: 333269806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_13
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2787
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5924f80f75594ef40a46ba5d7a92e96d
+      internalID: -1055350031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_14
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 2780
+        width: 42
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90ade5185ca65384a92e221df578230a
+      internalID: -1039800131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_15
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 2784
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637635e99f1af054a83d3c48a7947a23
+      internalID: -1764707417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_16
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 2711
+        width: 40
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f03d03e0aacce947b4f04fb9c90206a
+      internalID: -581910977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_17
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 2711
+        width: 37
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1f5819e128e9c4b887765a28c3bf9d
+      internalID: 551796121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_18
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2708
+        width: 41
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2481d485a093c6b4e9220093439af2d7
+      internalID: -1183710206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_19
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2706
+        width: 36
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa1213bef4e61614fafa6f2fd7b122bb
+      internalID: 1776225171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_20
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 2704
+        width: 33
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02e55fab2aad41f438bc40e604e49506
+      internalID: -987789819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_21
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 2702
+        width: 44
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd737b78988e6e45ae204eb54ea7273
+      internalID: 1259028111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_22
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 2704
+        width: 38
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 111bc2f2b8cd05a4c8e520ff7e9046e6
+      internalID: -2144240947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_23
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2632
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d766384db8138643903eb0103acc19e
+      internalID: 42927999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_24
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 2637
+        width: 40
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be958bba170051644afd120b02397913
+      internalID: 841272218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_25
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 2630
+        width: 33
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c754e58cfc5b2e748b369bf95431f6f6
+      internalID: 1544045014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_26
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 2635
+        width: 33
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa11dde351b87c245b989254230ccb6d
+      internalID: 1828834900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_27
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 2558
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c7a47c001a0f624daec7c429966852a
+      internalID: -1188849379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_28
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 2557
+        width: 41
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d89f91f967291747ba845788c0e17f4
+      internalID: 1288486818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_29
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2560
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5255bcf6cafbf0045a8132e22d534c85
+      internalID: -1108359666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_30
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 2559
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbf1967441f937147b4d6cddf732e060
+      internalID: 2135996281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_31
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 2550
+        width: 43
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93b9297f67db0c74e9425cf6af0096f3
+      internalID: -1952552785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_32
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 2549
+        width: 45
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b795366f896b134fab6be99cd4d527e
+      internalID: 1785010755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_33
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 2557
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a48b2d8de9d646d49b97b818676781ec
+      internalID: 2035885799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_34
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 2554
+        width: 35
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c583c5c210689049bbbf9ed3fcb7247
+      internalID: -871063077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_35
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 2553
+        width: 38
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff5b05ddd7c0f6746884959cd0e58dc6
+      internalID: -420450947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_36
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 2554
+        width: 38
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83d8a2db4f4af1746acb19a8899519c8
+      internalID: -863332278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_37
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 2557
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c680433b5e6a2694692135bbc39fd8cf
+      internalID: 1991175691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_38
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 2543
+        width: 38
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83e0fe31e320f0a4cbbf24d644ba8fe3
+      internalID: 2146476974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_39
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 2555
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cf26d3024e52f941af18c3a29ead4bb
+      internalID: -2003732324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_40
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 2167
+        width: 46
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c1b8a7cb3723345881ab4f962f5fe8
+      internalID: 213944695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_41
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 2168
+        width: 48
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdb90e012be84104aa9e45f846298823
+      internalID: 1779917795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_42
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 2168
+        width: 37
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f84efc09293de34d85ad72a2ead5a35
+      internalID: -1389654849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_43
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2168
+        width: 49
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e212e8ce98148e54fbb0604634fb88eb
+      internalID: 1098779455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_44
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 2159
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c1ef98b000aad34a88ad2689b2b8bf2
+      internalID: -1400840762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_45
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 2171
+        width: 45
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecbc0aa35ba914448d2cdfe797973a4
+      internalID: 2032255752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_46
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 2040
+        width: 281
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10e453317d8a38e4cba0086d301fe0ae
+      internalID: -9110955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_47
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2147
+        width: 140
+        height: 111
+      alignment: 9
+      pivot: {x: 0.50396335, y: 0.47719795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0856548c958df24f909bd4bf178f86a
+      internalID: 1436461708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_48
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2118
+        width: 206
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e4e23a54ba18e45aec26ac3e45f754
+      internalID: 887065401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_49
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2086
+        width: 280
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea6b58e9309f8324e95ef1197f961c96
+      internalID: -619653132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vegeta sprite sheet_50
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2041
+        width: 279
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67804c98578cac94793ca4dd3397fbf2
+      internalID: -1326753269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 46e5a309a7c6e4646ab4e2a534476275
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Vegeta sprite sheet_0: -7086509620455448451
+      Vegeta sprite sheet_1: 1841986840
+      Vegeta sprite sheet_10: -1480379789
+      Vegeta sprite sheet_11: -314318514
+      Vegeta sprite sheet_12: 333269806
+      Vegeta sprite sheet_13: -1055350031
+      Vegeta sprite sheet_14: -1039800131
+      Vegeta sprite sheet_15: -1764707417
+      Vegeta sprite sheet_16: -581910977
+      Vegeta sprite sheet_17: 551796121
+      Vegeta sprite sheet_18: -1183710206
+      Vegeta sprite sheet_19: 1776225171
+      Vegeta sprite sheet_2: 80527027
+      Vegeta sprite sheet_20: -987789819
+      Vegeta sprite sheet_21: 1259028111
+      Vegeta sprite sheet_22: -2144240947
+      Vegeta sprite sheet_23: 42927999
+      Vegeta sprite sheet_24: 841272218
+      Vegeta sprite sheet_25: 1544045014
+      Vegeta sprite sheet_26: 1828834900
+      Vegeta sprite sheet_27: -1188849379
+      Vegeta sprite sheet_28: 1288486818
+      Vegeta sprite sheet_29: -1108359666
+      Vegeta sprite sheet_3: 628642312
+      Vegeta sprite sheet_30: 2135996281
+      Vegeta sprite sheet_31: -1952552785
+      Vegeta sprite sheet_32: 1785010755
+      Vegeta sprite sheet_33: 2035885799
+      Vegeta sprite sheet_34: -871063077
+      Vegeta sprite sheet_35: -420450947
+      Vegeta sprite sheet_36: -863332278
+      Vegeta sprite sheet_37: 1991175691
+      Vegeta sprite sheet_38: 2146476974
+      Vegeta sprite sheet_39: -2003732324
+      Vegeta sprite sheet_4: 1308166581
+      Vegeta sprite sheet_40: 213944695
+      Vegeta sprite sheet_41: 1779917795
+      Vegeta sprite sheet_42: -1389654849
+      Vegeta sprite sheet_43: 1098779455
+      Vegeta sprite sheet_44: -1400840762
+      Vegeta sprite sheet_45: 2032255752
+      Vegeta sprite sheet_46: -9110955
+      Vegeta sprite sheet_47: 1436461708
+      Vegeta sprite sheet_48: 887065401
+      Vegeta sprite sheet_49: -619653132
+      Vegeta sprite sheet_5: -1687373942
+      Vegeta sprite sheet_50: -1326753269
+      Vegeta sprite sheet_6: -80108374
+      Vegeta sprite sheet_7: -1275388977
+      Vegeta sprite sheet_8: 119419646
+      Vegeta sprite sheet_9: -718575747
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

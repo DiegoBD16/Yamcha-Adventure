@@ -14,19 +14,61 @@ public class Player_Script : MonoBehaviour
     private bool girar = false;
     private bool esInvulnerable = false; 
     private bool estaMuerto = false;
+    private bool puedeMoverse = false;
+
+    [Header("Configuración Inicial")]
+    [SerializeField] private float tiempoEsperaInicial = 3f;
+
     [SerializeField] private Slider barraSalud; 
+
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip clipAtaque;
 
     void Start()
     {
         animator = GetComponent<Animator>();
         cuerpo = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
-        cuerpo.gravityScale = 1f;
+
+        // Comprobamos el nombre exacto de la escena actual
+        string nombreEscena = SceneManager.GetActiveScene().name;
+        if (nombreEscena == "Nivel 1" || nombreEscena == "Nivel 2")
+        {
+            cuerpo.gravityScale = 1f;
+        }
+        else
+        {
+            cuerpo.gravityScale = 0f;
+        }
+
+        if (audioSource == null)
+        {
+            audioSource = GetComponent<AudioSource>();
+            if (audioSource == null)
+            {
+                audioSource = gameObject.AddComponent<AudioSource>();
+            }
+        }
+
+        StartCoroutine(EsperarAlInicio());
+    }
+
+    private IEnumerator EsperarAlInicio()
+    {
+        puedeMoverse = false;
+        cuerpo.linearVelocity = Vector2.zero;
+        animator.SetBool("En_Movimiento", false);
+
+        yield return new WaitForSeconds(tiempoEsperaInicial);
+
+        puedeMoverse = true;
     }
 
     void Update()
     {
-        if (estaMuerto) return;
+        if (estaMuerto || !puedeMoverse) return;
+
         RevisarMovimiento();
         RevisarAtaques();
         RevisarSubida();
@@ -43,7 +85,6 @@ public class Player_Script : MonoBehaviour
             return; 
         }
         
-
         StartCoroutine(RutinaInvulnerabilidad());
     }
 
@@ -109,7 +150,7 @@ public class Player_Script : MonoBehaviour
         }
         else
         {
-           spriteRenderer.flipX = false; 
+           spriteRenderer.flipX = false;
         }
     }
 
@@ -167,7 +208,6 @@ public class Player_Script : MonoBehaviour
         {
             cuerpo.gravityScale = 10f;
         }
-        
     }
 
     private void RevisarAtaques()
@@ -179,14 +219,21 @@ public class Player_Script : MonoBehaviour
         }
     }
 
-    private System.Collections.IEnumerator EjecutarAtaqueConEspera(string triggerAnimacion, string nombreAtaque, float duracionAnimacion)
+    private IEnumerator EjecutarAtaqueConEspera(string triggerAnimacion, string nombreAtaque, float duracionAnimacion)
     {
         estaAtacando = true;
         animator.SetTrigger(triggerAnimacion);
         print(nombreAtaque);
+
+        if (audioSource != null && clipAtaque != null)
+        {
+            audioSource.PlayOneShot(clipAtaque);
+        }
+
         yield return new WaitForSeconds(duracionAnimacion);
         estaAtacando = false;
     }
+
     public void Curar(float cantidad)
     {
         if (estaMuerto) return;
@@ -195,6 +242,5 @@ public class Player_Script : MonoBehaviour
         {
             barraSalud.value = barraSalud.maxValue;
         }
-        
     }
 }

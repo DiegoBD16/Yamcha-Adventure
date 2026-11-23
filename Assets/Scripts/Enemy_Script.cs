@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using TMPro; // Asegúrate de tener esto si usas TextMeshPro para la UI
 
 public class Enemy_Controller : MonoBehaviour
 {
@@ -16,6 +17,33 @@ public class Enemy_Controller : MonoBehaviour
     private Rigidbody2D cuerpo;
     private Animator animator;
     private SpriteRenderer spriteRenderer;
+    [SerializeField] private AudioClip clipDanio1; 
+    [SerializeField] private AudioClip clipDanio2;
+
+    // --- NUEVO: Puntuación ---
+    [Header("Puntuación")]
+    [SerializeField] private int puntosAlMorir = 100;
+    // Puedes arrastrar aquí el componente TextMeshProUGUI desde el Inspector, 
+    // o dejarlo vacío si usas un GameManager global que gestione la puntuación.
+    public static int puntuacionTotal = 0; // Tu variable actual
+
+    // Esto se ejecuta automáticamente justo antes de que cargue cualquier escena al dar a Play
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    private static void ResetearPuntuacionAlIniciar()
+    {
+        puntuacionTotal = 0;
+    }
+    [SerializeField] private TextMeshProUGUI textoPuntuacionUI; 
+
+        public void AsignarTextoPuntuacion(TextMeshProUGUI textoUI)
+    {
+        textoPuntuacionUI = textoUI;
+        if (textoPuntuacionUI != null)
+        {
+            textoPuntuacionUI.text = "Puntos: " + puntuacionTotal;
+        }
+    }
+
 
     void Start()
     {
@@ -27,6 +55,16 @@ public class Enemy_Controller : MonoBehaviour
         if (objJugador != null)
         {
             jugador = objJugador.transform;
+        }
+
+        // Si no asignaste el texto a mano, intenta buscarlo por etiqueta en la UI
+        if (textoPuntuacionUI == null)
+        {
+            GameObject objTexto = GameObject.FindWithTag("TextoPuntuacion");
+            if (objTexto != null)
+            {
+                textoPuntuacionUI = objTexto.GetComponent<TextMeshProUGUI>();
+            }
         }
     }
 
@@ -110,9 +148,16 @@ public class Enemy_Controller : MonoBehaviour
     private IEnumerator MorirRutina()
     {
         estaMuerto = true;
-        yield return new WaitForSeconds(0.2f); 
+        puntuacionTotal += puntosAlMorir;
+        if (textoPuntuacionUI != null)
+        {
+            textoPuntuacionUI.text = "Puntos: " + puntuacionTotal;
+        }
+        AudioSource.PlayClipAtPoint(clipDanio1, cuerpo.transform.position);
+        
+        yield return new WaitForSeconds(0.3f); 
+        
         enabled = false;
-        StopAllCoroutines();
         cuerpo.linearVelocity = Vector2.zero;
         cuerpo.simulated = false;
         animator.ResetTrigger("Atacando");
@@ -120,6 +165,9 @@ public class Enemy_Controller : MonoBehaviour
         animator.SetBool("Subiendo", false);
         animator.SetBool("Bajando", false);
         animator.SetTrigger("Morir");
+        yield return new WaitForSeconds(0.3f); 
+        AudioSource.PlayClipAtPoint(clipDanio2, cuerpo.transform.position);
+        
         yield return new WaitForSeconds(1.5f); 
         spriteRenderer.enabled = false;
         Destroy(gameObject);

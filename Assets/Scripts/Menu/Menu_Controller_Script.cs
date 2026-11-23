@@ -2,7 +2,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-public class Meno_Controller_Script : MonoBehaviour
+public class Menu_Controller_Script : MonoBehaviour
 {
     [SerializeField] Button _StartGameButton;
     [SerializeField] Button _LeaveGameButton;
@@ -14,7 +14,7 @@ public class Meno_Controller_Script : MonoBehaviour
     }
     public void Jugar()
     {
-        SceneManager.LoadScene("Tutorial");
+        SceneManager.LoadScene("Nivel 1");
     }
     public void Salir()
     {

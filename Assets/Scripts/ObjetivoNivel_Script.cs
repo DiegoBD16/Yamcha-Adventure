@@ -6,6 +6,7 @@ public class ObjetivoNivel_Script : MonoBehaviour
 {
     private Animator animatorObjetivo;
     private bool objetivoCompletado = false;
+    [SerializeField] private string SiguienteEscena;
 
     void Start()
     {
@@ -31,6 +32,6 @@ public class ObjetivoNivel_Script : MonoBehaviour
     private IEnumerator EsperarYCambiarEscena(float segundos)
     {
         yield return new WaitForSeconds(segundos);
-        SceneManager.LoadScene("MainMenu");
+        SceneManager.LoadScene(SiguienteEscena);
     }
 }
