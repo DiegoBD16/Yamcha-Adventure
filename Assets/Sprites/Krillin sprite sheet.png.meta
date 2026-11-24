@@ -1,0 +1,2133 @@
+fileFormatVersion: 2
+guid: 717705047e2af1b4599b703068821d65
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1475147953581362299
+    second: Krillin sprite sheet_0
+  - first:
+      213: -4211252780760363810
+    second: Krillin sprite sheet_1
+  - first:
+      213: -579599736443023363
+    second: Krillin sprite sheet_2
+  - first:
+      213: -429278184044247210
+    second: Krillin sprite sheet_3
+  - first:
+      213: -8190533717966375707
+    second: Krillin sprite sheet_4
+  - first:
+      213: -198219953366053081
+    second: Krillin sprite sheet_5
+  - first:
+      213: 7662638360366721780
+    second: Krillin sprite sheet_6
+  - first:
+      213: -6249509015639049098
+    second: Krillin sprite sheet_7
+  - first:
+      213: -4131015957431004617
+    second: Krillin sprite sheet_8
+  - first:
+      213: 2665289993483758427
+    second: Krillin sprite sheet_9
+  - first:
+      213: -617579777362506670
+    second: Krillin sprite sheet_10
+  - first:
+      213: -5149676040577329615
+    second: Krillin sprite sheet_11
+  - first:
+      213: -5490132822147550853
+    second: Krillin sprite sheet_12
+  - first:
+      213: 8225021961934046701
+    second: Krillin sprite sheet_13
+  - first:
+      213: -8603407094328586095
+    second: Krillin sprite sheet_14
+  - first:
+      213: -1693211997177002854
+    second: Krillin sprite sheet_15
+  - first:
+      213: 2261430403612739806
+    second: Krillin sprite sheet_16
+  - first:
+      213: 7915695872160556738
+    second: Krillin sprite sheet_17
+  - first:
+      213: -5355963585136068794
+    second: Krillin sprite sheet_18
+  - first:
+      213: 7957831741192255928
+    second: Krillin sprite sheet_19
+  - first:
+      213: 4617344860991787665
+    second: Krillin sprite sheet_20
+  - first:
+      213: -2224146003230459209
+    second: Krillin sprite sheet_21
+  - first:
+      213: -3853665229522442051
+    second: Krillin sprite sheet_22
+  - first:
+      213: 1821348091676382602
+    second: Krillin sprite sheet_23
+  - first:
+      213: 6784753535062138065
+    second: Krillin sprite sheet_24
+  - first:
+      213: 3445837479366137547
+    second: Krillin sprite sheet_25
+  - first:
+      213: 1467295306363037754
+    second: Krillin sprite sheet_26
+  - first:
+      213: 7342068151774685333
+    second: Krillin sprite sheet_27
+  - first:
+      213: -2295216083575037993
+    second: Krillin sprite sheet_28
+  - first:
+      213: -8789655352913421281
+    second: Krillin sprite sheet_29
+  - first:
+      213: -4087299298139755678
+    second: Krillin sprite sheet_30
+  - first:
+      213: 7887938418728423367
+    second: Krillin sprite sheet_31
+  - first:
+      213: -6281382926025819641
+    second: Krillin sprite sheet_32
+  - first:
+      213: 3780875083326221640
+    second: Krillin sprite sheet_33
+  - first:
+      213: 6095501292676367186
+    second: Krillin sprite sheet_34
+  - first:
+      213: 6754569673565186609
+    second: Krillin sprite sheet_35
+  - first:
+      213: -7240341867637519693
+    second: Krillin sprite sheet_36
+  - first:
+      213: 1118252973371096886
+    second: Krillin sprite sheet_37
+  - first:
+      213: -3040840083003508890
+    second: Krillin sprite sheet_38
+  - first:
+      213: 1752834876719478432
+    second: Krillin sprite sheet_39
+  - first:
+      213: -7761246007391342994
+    second: Krillin sprite sheet_40
+  - first:
+      213: -7279895406772955069
+    second: Krillin sprite sheet_41
+  - first:
+      213: 5962406649748291741
+    second: Krillin sprite sheet_42
+  - first:
+      213: 4636824729743926203
+    second: Krillin sprite sheet_43
+  - first:
+      213: -1154250423498318568
+    second: Krillin sprite sheet_44
+  - first:
+      213: -5418315580591028261
+    second: Krillin sprite sheet_45
+  - first:
+      213: -7430201451111692272
+    second: Krillin sprite sheet_46
+  - first:
+      213: -1348087391999757728
+    second: Krillin sprite sheet_47
+  - first:
+      213: 7481711254952539421
+    second: Krillin sprite sheet_48
+  - first:
+      213: 8449550242161188987
+    second: Krillin sprite sheet_49
+  - first:
+      213: 8536175967651587995
+    second: Krillin sprite sheet_50
+  - first:
+      213: -6659766441992431336
+    second: Krillin sprite sheet_51
+  - first:
+      213: -1790165083266775796
+    second: Krillin sprite sheet_52
+  - first:
+      213: -7488573910595034694
+    second: Krillin sprite sheet_53
+  - first:
+      213: -8599448679850057002
+    second: Krillin sprite sheet_54
+  - first:
+      213: -856882566726983070
+    second: Krillin sprite sheet_55
+  - first:
+      213: -4764587488327453637
+    second: Krillin sprite sheet_56
+  - first:
+      213: 499757807832314718
+    second: Krillin sprite sheet_57
+  - first:
+      213: 8098918892175820066
+    second: Krillin sprite sheet_58
+  - first:
+      213: -6528150769371535098
+    second: Krillin sprite sheet_59
+  - first:
+      213: 6760993753578327575
+    second: Krillin sprite sheet_60
+  - first:
+      213: 7894858388902691025
+    second: Krillin sprite sheet_61
+  - first:
+      213: -7971185609674185222
+    second: Krillin sprite sheet_62
+  - first:
+      213: -1830738270629157288
+    second: Krillin sprite sheet_63
+  - first:
+      213: 7181132312663647532
+    second: Krillin sprite sheet_64
+  - first:
+      213: -9096331640792922600
+    second: Krillin sprite sheet_65
+  - first:
+      213: 436979525189287914
+    second: Krillin sprite sheet_66
+  - first:
+      213: 4639908243718600821
+    second: Krillin sprite sheet_67
+  - first:
+      213: 9042484974618744904
+    second: Krillin sprite sheet_68
+  - first:
+      213: -5198158326763550519
+    second: Krillin sprite sheet_69
+  - first:
+      213: 3304535237902691805
+    second: Krillin sprite sheet_70
+  - first:
+      213: 748969708685575088
+    second: Krillin sprite sheet_71
+  - first:
+      213: 4076370655187427834
+    second: Krillin sprite sheet_72
+  - first:
+      213: -2328548805276733802
+    second: Krillin sprite sheet_73
+  - first:
+      213: -7122088749593240847
+    second: Krillin sprite sheet_74
+  - first:
+      213: 236901598028222723
+    second: Krillin sprite sheet_75
+  - first:
+      213: -3223973171316153560
+    second: Krillin sprite sheet_76
+  - first:
+      213: -5383744796301687245
+    second: Krillin sprite sheet_77
+  - first:
+      213: -8851322837126868894
+    second: Krillin sprite sheet_78
+  - first:
+      213: 5369176577620697323
+    second: Krillin sprite sheet_79
+  - first:
+      213: -6301148843940265809
+    second: Krillin sprite sheet_80
+  - first:
+      213: 5574789255180192793
+    second: Krillin sprite sheet_81
+  - first:
+      213: 6835499795428766625
+    second: Krillin sprite sheet_82
+  - first:
+      213: 2396331733203862414
+    second: Krillin sprite sheet_83
+  - first:
+      213: -5323587130641262136
+    second: Krillin sprite sheet_84
+  - first:
+      213: -4627706324939621439
+    second: Krillin sprite sheet_85
+  - first:
+      213: 2778675861772662018
+    second: Krillin sprite sheet_86
+  - first:
+      213: 7518365493364550629
+    second: Krillin sprite sheet_87
+  - first:
+      213: 6076624106737290303
+    second: Krillin sprite sheet_88
+  - first:
+      213: 6181222778015355673
+    second: Krillin sprite sheet_89
+  - first:
+      213: -5560261756424838660
+    second: Krillin sprite sheet_90
+  - first:
+      213: 6732367647773668665
+    second: Krillin sprite sheet_91
+  - first:
+      213: -7727772459516396259
+    second: Krillin sprite sheet_92
+  - first:
+      213: -5720448955358445271
+    second: Krillin sprite sheet_93
+  - first:
+      213: -4723531095982385025
+    second: Krillin sprite sheet_94
+  - first:
+      213: 5932246523349200194
+    second: Krillin sprite sheet_95
+  - first:
+      213: -2101327564681619262
+    second: Krillin sprite sheet_96
+  - first:
+      213: -7061467150471776800
+    second: Krillin sprite sheet_97
+  - first:
+      213: -8935252819369885061
+    second: Krillin sprite sheet_98
+  - first:
+      213: -2939587607307855417
+    second: Krillin sprite sheet_99
+  - first:
+      213: -7696278391318161198
+    second: Krillin sprite sheet_100
+  - first:
+      213: 357847321240357751
+    second: Krillin sprite sheet_101
+  - first:
+      213: 785792712884015908
+    second: Krillin sprite sheet_102
+  - first:
+      213: 3981166647088032146
+    second: Krillin sprite sheet_103
+  - first:
+      213: 631885145915053954
+    second: Krillin sprite sheet_104
+  - first:
+      213: 2410340471206954881
+    second: Krillin sprite sheet_105
+  - first:
+      213: -3009666438434223402
+    second: Krillin sprite sheet_106
+  - first:
+      213: 3949136539490445029
+    second: Krillin sprite sheet_107
+  - first:
+      213: -4586527754577740629
+    second: Krillin sprite sheet_108
+  - first:
+      213: -5914333514339480177
+    second: Krillin sprite sheet_109
+  - first:
+      213: 2854830149607352314
+    second: Krillin sprite sheet_110
+  - first:
+      213: -3502859420197388707
+    second: Krillin sprite sheet_111
+  - first:
+      213: -1656747164498743526
+    second: Krillin sprite sheet_112
+  - first:
+      213: -3417547782435833609
+    second: Krillin sprite sheet_113
+  - first:
+      213: 3251331113432757122
+    second: Krillin sprite sheet_114
+  - first:
+      213: -7845007263285457907
+    second: Krillin sprite sheet_115
+  - first:
+      213: -3272446256161859463
+    second: Krillin sprite sheet_116
+  - first:
+      213: 3355446821828899216
+    second: Krillin sprite sheet_117
+  - first:
+      213: 6777028336450078300
+    second: Krillin sprite sheet_118
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Krillin sprite sheet_2
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 954
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff476d4c19d4f7f0800000000000000
+      internalID: -579599736443023363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_3
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 954
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657c73a14c5ea0af0800000000000000
+      internalID: -429278184044247210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_4
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 954
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e431c39af0655e80800000000000000
+      internalID: -8190533717966375707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_5
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 954
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fc83ca008cf3df0800000000000000
+      internalID: -198219953366053081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_11
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 913
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1365c0ddceca888b0800000000000000
+      internalID: -5149676040577329615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_12
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 911
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71be2649412fc3b0800000000000000
+      internalID: -5490132822147550853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_13
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 909
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de58dd675e5252270800000000000000
+      internalID: 8225021961934046701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_14
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 906
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190187c94de8a9880800000000000000
+      internalID: -8603407094328586095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_24
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 861
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc54f99469482e50800000000000000
+      internalID: 6784753535062138065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_25
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 859
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6985f3ee212df20800000000000000
+      internalID: 3445837479366137547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_26
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 859
+        width: 48
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38ed5c9e41ec5410800000000000000
+      internalID: 1467295306363037754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_27
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 859
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5982d37851444e560800000000000000
+      internalID: 7342068151774685333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_32
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 807
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70af60c428b04d8a0800000000000000
+      internalID: -6281382926025819641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_33
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 807
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84de8c93bdd587430800000000000000
+      internalID: 3780875083326221640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_34
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 807
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253c8ed5122979450800000000000000
+      internalID: 6095501292676367186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_35
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 808
+        width: 47
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13aaa73b45d0dbd50800000000000000
+      internalID: 6754569673565186609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_36
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 807
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bac31fae63258b90800000000000000
+      internalID: -7240341867637519693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_37
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 807
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ffece8725d48f00800000000000000
+      internalID: 1118252973371096886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_38
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 807
+        width: 48
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6677ec93e04ccc5d0800000000000000
+      internalID: -3040840083003508890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_39
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 807
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6b7c09802535810800000000000000
+      internalID: 1752834876719478432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_46
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 751
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01845e8a52f92e890800000000000000
+      internalID: -7430201451111692272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_47
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 751
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062fba1d8a1aa4de0800000000000000
+      internalID: -1348087391999757728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_48
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 749
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15fc7f1fb064d760800000000000000
+      internalID: 7481711254952539421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_49
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 750
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7065d77d25d24570800000000000000
+      internalID: 8449550242161188987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_50
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 751
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b976914e0d6967670800000000000000
+      internalID: 8536175967651587995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_58
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 688
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22507d092d3256070800000000000000
+      internalID: 8098918892175820066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_59
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 689
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609aa6f76795765a0800000000000000
+      internalID: -6528150769371535098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_60
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 688
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ecba26fffd3dd50800000000000000
+      internalID: 6760993753578327575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_61
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 688
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0ce8e30eb209d60800000000000000
+      internalID: 7894858388902691025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_65
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 617
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816446f219653c180800000000000000
+      internalID: -9096331640792922600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_66
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 617
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefb60d1096701600800000000000000
+      internalID: 436979525189287914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_67
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 617
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578f041e6f3446040800000000000000
+      internalID: 4639908243718600821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_68
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 617
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84815fedc2c5d7d70800000000000000
+      internalID: 9042484974618744904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_71
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 564
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b34bb95bffd46a00800000000000000
+      internalID: 748969708685575088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_72
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 564
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1e54b638d229830800000000000000
+      internalID: 4076370655187427834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_73
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 564
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ee153e2355fafd0800000000000000
+      internalID: -2328548805276733802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_74
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 565
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa50b54402492d90800000000000000
+      internalID: -7122088749593240847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_75
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 567
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301d13d8fb4a94300800000000000000
+      internalID: 236901598028222723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_78
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 498
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26010c4a6c8c92580800000000000000
+      internalID: -8851322837126868894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_79
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 498
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0ed6576a5238a40800000000000000
+      internalID: 5369176577620697323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_80
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 498
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0c318e282dd88a0800000000000000
+      internalID: -6301148843940265809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_81
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 498
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c0ea48a41ad5d40800000000000000
+      internalID: 5574789255180192793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_82
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 498
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a379c019d29cde50800000000000000
+      internalID: 6835499795428766625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_83
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 498
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83cc99d30b714120800000000000000
+      internalID: 2396331733203862414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_84
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 496
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c95943d5b1de16b0800000000000000
+      internalID: -5323587130641262136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_85
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 497
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb3529bd9517cfb0800000000000000
+      internalID: -4627706324939621439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_86
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 495
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20579e669f6df8620800000000000000
+      internalID: 2778675861772662018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_87
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 495
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb6c8b0599965860800000000000000
+      internalID: 7518365493364550629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_88
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 495
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cc6a30e61845450800000000000000
+      internalID: 6076624106737290303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_89
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 495
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9139829fd5d18c550800000000000000
+      internalID: 6181222778015355673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_91
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 436
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935b1eeb4bc2e6d50800000000000000
+      internalID: 6732367647773668665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_92
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 436
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d7a7d34ef61c490800000000000000
+      internalID: -7727772459516396259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_93
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 436
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9210b1cbbf1ec90b0800000000000000
+      internalID: -5720448955358445271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_94
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 435
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78557a9e75a27eb0800000000000000
+      internalID: -4723531095982385025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_95
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 436
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d664858c2935250800000000000000
+      internalID: 5932246523349200194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_96
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 437
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c85a6696b596d2e0800000000000000
+      internalID: -2101327564681619262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_97
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 438
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e53a073a01a00e90800000000000000
+      internalID: -7061467150471776800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_98
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 438
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72862bd6ea9ff380800000000000000
+      internalID: -8935252819369885061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_101
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 378
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b4b522e3457f400800000000000000
+      internalID: 357847321240357751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_106
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 323
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da86b4f1548b36d0800000000000000
+      internalID: -3009666438434223402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_107
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 323
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6e7dd52c62ec630800000000000000
+      internalID: 3949136539490445029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_108
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 323
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac7ce3ce416950c0800000000000000
+      internalID: -4586527754577740629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_109
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 320
+        width: 112
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d8b9211011ceda0800000000000000
+      internalID: -5914333514339480177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_112
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 271
+        width: 126
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1faa615b3d0209e0800000000000000
+      internalID: -1656747164498743526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_113
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 224
+        width: 167
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8fcf8166e6290d0800000000000000
+      internalID: -3417547782435833609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_114
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 166
+        width: 198
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283b55fdb6c0f1d20800000000000000
+      internalID: 3251331113432757122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_115
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 117
+        width: 238
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cc28b657fe02390800000000000000
+      internalID: -7845007263285457907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_116
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 69
+        width: 293
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9785aead77fe592d0800000000000000
+      internalID: -3272446256161859463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_117
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 16
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09133d54b11f09e20800000000000000
+      internalID: 3355446821828899216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krillin sprite sheet_118
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 16
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c560dd2ad57dc0e50800000000000000
+      internalID: 6777028336450078300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 37fecb6aba6663144b430589abe4a649
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Krillin sprite sheet_0: -1475147953581362299
+      Krillin sprite sheet_1: -4211252780760363810
+      Krillin sprite sheet_10: -617579777362506670
+      Krillin sprite sheet_100: -7696278391318161198
+      Krillin sprite sheet_101: 357847321240357751
+      Krillin sprite sheet_102: 785792712884015908
+      Krillin sprite sheet_103: 3981166647088032146
+      Krillin sprite sheet_104: 631885145915053954
+      Krillin sprite sheet_105: 2410340471206954881
+      Krillin sprite sheet_106: -3009666438434223402
+      Krillin sprite sheet_107: 3949136539490445029
+      Krillin sprite sheet_108: -4586527754577740629
+      Krillin sprite sheet_109: -5914333514339480177
+      Krillin sprite sheet_11: -5149676040577329615
+      Krillin sprite sheet_110: 2854830149607352314
+      Krillin sprite sheet_111: -3502859420197388707
+      Krillin sprite sheet_112: -1656747164498743526
+      Krillin sprite sheet_113: -3417547782435833609
+      Krillin sprite sheet_114: 3251331113432757122
+      Krillin sprite sheet_115: -7845007263285457907
+      Krillin sprite sheet_116: -3272446256161859463
+      Krillin sprite sheet_117: 3355446821828899216
+      Krillin sprite sheet_118: 6777028336450078300
+      Krillin sprite sheet_12: -5490132822147550853
+      Krillin sprite sheet_13: 8225021961934046701
+      Krillin sprite sheet_14: -8603407094328586095
+      Krillin sprite sheet_15: -1693211997177002854
+      Krillin sprite sheet_16: 2261430403612739806
+      Krillin sprite sheet_17: 7915695872160556738
+      Krillin sprite sheet_18: -5355963585136068794
+      Krillin sprite sheet_19: 7957831741192255928
+      Krillin sprite sheet_2: -579599736443023363
+      Krillin sprite sheet_20: 4617344860991787665
+      Krillin sprite sheet_21: -2224146003230459209
+      Krillin sprite sheet_22: -3853665229522442051
+      Krillin sprite sheet_23: 1821348091676382602
+      Krillin sprite sheet_24: 6784753535062138065
+      Krillin sprite sheet_25: 3445837479366137547
+      Krillin sprite sheet_26: 1467295306363037754
+      Krillin sprite sheet_27: 7342068151774685333
+      Krillin sprite sheet_28: -2295216083575037993
+      Krillin sprite sheet_29: -8789655352913421281
+      Krillin sprite sheet_3: -429278184044247210
+      Krillin sprite sheet_30: -4087299298139755678
+      Krillin sprite sheet_31: 7887938418728423367
+      Krillin sprite sheet_32: -6281382926025819641
+      Krillin sprite sheet_33: 3780875083326221640
+      Krillin sprite sheet_34: 6095501292676367186
+      Krillin sprite sheet_35: 6754569673565186609
+      Krillin sprite sheet_36: -7240341867637519693
+      Krillin sprite sheet_37: 1118252973371096886
+      Krillin sprite sheet_38: -3040840083003508890
+      Krillin sprite sheet_39: 1752834876719478432
+      Krillin sprite sheet_4: -8190533717966375707
+      Krillin sprite sheet_40: -7761246007391342994
+      Krillin sprite sheet_41: -7279895406772955069
+      Krillin sprite sheet_42: 5962406649748291741
+      Krillin sprite sheet_43: 4636824729743926203
+      Krillin sprite sheet_44: -1154250423498318568
+      Krillin sprite sheet_45: -5418315580591028261
+      Krillin sprite sheet_46: -7430201451111692272
+      Krillin sprite sheet_47: -1348087391999757728
+      Krillin sprite sheet_48: 7481711254952539421
+      Krillin sprite sheet_49: 8449550242161188987
+      Krillin sprite sheet_5: -198219953366053081
+      Krillin sprite sheet_50: 8536175967651587995
+      Krillin sprite sheet_51: -6659766441992431336
+      Krillin sprite sheet_52: -1790165083266775796
+      Krillin sprite sheet_53: -7488573910595034694
+      Krillin sprite sheet_54: -8599448679850057002
+      Krillin sprite sheet_55: -856882566726983070
+      Krillin sprite sheet_56: -4764587488327453637
+      Krillin sprite sheet_57: 499757807832314718
+      Krillin sprite sheet_58: 8098918892175820066
+      Krillin sprite sheet_59: -6528150769371535098
+      Krillin sprite sheet_6: 7662638360366721780
+      Krillin sprite sheet_60: 6760993753578327575
+      Krillin sprite sheet_61: 7894858388902691025
+      Krillin sprite sheet_62: -7971185609674185222
+      Krillin sprite sheet_63: -1830738270629157288
+      Krillin sprite sheet_64: 7181132312663647532
+      Krillin sprite sheet_65: -9096331640792922600
+      Krillin sprite sheet_66: 436979525189287914
+      Krillin sprite sheet_67: 4639908243718600821
+      Krillin sprite sheet_68: 9042484974618744904
+      Krillin sprite sheet_69: -5198158326763550519
+      Krillin sprite sheet_7: -6249509015639049098
+      Krillin sprite sheet_70: 3304535237902691805
+      Krillin sprite sheet_71: 748969708685575088
+      Krillin sprite sheet_72: 4076370655187427834
+      Krillin sprite sheet_73: -2328548805276733802
+      Krillin sprite sheet_74: -7122088749593240847
+      Krillin sprite sheet_75: 236901598028222723
+      Krillin sprite sheet_76: -3223973171316153560
+      Krillin sprite sheet_77: -5383744796301687245
+      Krillin sprite sheet_78: -8851322837126868894
+      Krillin sprite sheet_79: 5369176577620697323
+      Krillin sprite sheet_8: -4131015957431004617
+      Krillin sprite sheet_80: -6301148843940265809
+      Krillin sprite sheet_81: 5574789255180192793
+      Krillin sprite sheet_82: 6835499795428766625
+      Krillin sprite sheet_83: 2396331733203862414
+      Krillin sprite sheet_84: -5323587130641262136
+      Krillin sprite sheet_85: -4627706324939621439
+      Krillin sprite sheet_86: 2778675861772662018
+      Krillin sprite sheet_87: 7518365493364550629
+      Krillin sprite sheet_88: 6076624106737290303
+      Krillin sprite sheet_89: 6181222778015355673
+      Krillin sprite sheet_9: 2665289993483758427
+      Krillin sprite sheet_90: -5560261756424838660
+      Krillin sprite sheet_91: 6732367647773668665
+      Krillin sprite sheet_92: -7727772459516396259
+      Krillin sprite sheet_93: -5720448955358445271
+      Krillin sprite sheet_94: -4723531095982385025
+      Krillin sprite sheet_95: 5932246523349200194
+      Krillin sprite sheet_96: -2101327564681619262
+      Krillin sprite sheet_97: -7061467150471776800
+      Krillin sprite sheet_98: -8935252819369885061
+      Krillin sprite sheet_99: -2939587607307855417
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

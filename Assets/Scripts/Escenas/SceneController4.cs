@@ -16,7 +16,7 @@ public class SceneController4_Script : MonoBehaviour
     [SerializeField] private float margenInferior = -4f;
     [SerializeField] private float margenSuperior = 4f;
     [SerializeField] private int maximoEnemigosSimultaneos = 10;
-
+    [SerializeField] private GameObject jugador;
     private bool objetivoActivado = false;
 
     private void Start()
@@ -65,8 +65,8 @@ public class SceneController4_Script : MonoBehaviour
     {
         if (prefabEnemigo == null) return;
 
-        float posX = Random.Range(margenIzquierdo, margenDerecho);
-        float posY = Random.Range(margenInferior, margenSuperior);
+        float posX = Random.Range((jugador.transform.position.x + 10), (jugador.transform.position.x - 10));
+        float posY = Random.Range((jugador.transform.position.y + 5), (jugador.transform.position.y - 5));
         Vector2 posicionAleatoria = new Vector2(posX, posY);
 
         GameObject nuevoEnemigo = Instantiate(prefabEnemigo, posicionAleatoria, Quaternion.identity, transform);

@@ -17,6 +17,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Nivel 3.unity
     guid: 3e1c85e5fe8efc24581dfeb057877eec
+  - enabled: 1
+    path: Assets/Scenes/Nivel 4.unity
+    guid: 41e05bdcf77737047891e93f180a43f2
+  - enabled: 1
+    path: Assets/Scenes/Nivel 5.unity
+    guid: 60189a45d1979b440bd994ee565203de
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
