@@ -278,6 +278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f63d01ca12d77c4a9e3d6d27c1b7243, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  tiempoEsperaInicial: 3
   barraSalud: {fileID: 0}
   audioSource: {fileID: 7504971601693422538}
   clipAtaque: {fileID: 8300000, guid: b77b2e75f29179c47b18782a20b6eef8, type: 3}
@@ -294,7 +295,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 0.089
+  m_Volume: 0.2
   m_Pitch: 1
   Loop: 0
   Mute: 0

@@ -6,10 +6,8 @@ public class Player_Attack_Script : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        // Ignoramos al propio jugador
         if (collision.CompareTag("Player")) return;
 
-        // 1. COMPROBACIÓN PARA ENEMIGOS NORMALES
         Enemy_Controller enemigo = collision.GetComponentInParent<Enemy_Controller>();
         if (enemigo != null)
         {
@@ -22,10 +20,8 @@ public class Player_Attack_Script : MonoBehaviour
             }
 
             enemigo.Morir();
-            return; // Salimos para que no siga buscando
+            return;
         }
-
-        // 2. COMPROBACIÓN PARA EL BOSS
         Boss_Controller boss = collision.GetComponentInParent<Boss_Controller>();
         if (boss != null)
         {
@@ -34,10 +30,8 @@ public class Player_Attack_Script : MonoBehaviour
             {
                 Vector2 forceDirection = (boss.transform.position - transform.position).normalized;
                 rb.mass = 1;
-                rb.AddForce(forceDirection * (fuerzaEmpuje * 0.5f), ForceMode2D.Impulse); // Un empuje un poco menor al ser un jefe pesado
+                rb.AddForce(forceDirection * (fuerzaEmpuje * 0.5f), ForceMode2D.Impulse); 
             }
-
-            // Llamamos a la función de daño del Boss (le quita 25 y activa el trigger "danio")
             boss.RecibirDanio();
         }
     }

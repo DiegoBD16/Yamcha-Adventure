@@ -68,7 +68,7 @@ public class GeneradorObstaculos_Script : MonoBehaviour
         }
         
         rbObstaculo.bodyType = RigidbodyType2D.Dynamic;
-        rbObstaculo.gravityScale = 1f;                 
+        rbObstaculo.gravityScale = 0.7f;                 
         rbObstaculo.linearVelocity = Vector2.zero;     
 
         // Aseguramos que tenga un Collider

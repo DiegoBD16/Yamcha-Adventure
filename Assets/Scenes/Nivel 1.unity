@@ -346,10 +346,6 @@ PrefabInstance:
       propertyPath: textoPuntuacionUI
       value: 
       objectReference: {fileID: 1520859768}
-    - target: {fileID: 1504921486457939237, guid: a4aa7ea73ae49b642a4ff7673a11ecba, type: 3}
-      propertyPath: m_FlipX
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 2775195862071967015, guid: a4aa7ea73ae49b642a4ff7673a11ecba, type: 3}
       propertyPath: m_LocalPosition.x
       value: -21.41
@@ -662,7 +658,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 9f14b5cc9f1ba5140aec2cb647435b8d, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.3
+  m_Volume: 0.15
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -1609,7 +1605,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a1a5b711e0fa86348b643e8782ca2d8a, type: 3}
---- !u!1001 &1486481047
+--- !u!1001 &1493447210
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -1623,11 +1619,11 @@ PrefabInstance:
       objectReference: {fileID: 1520859768}
     - target: {fileID: 2775195862071967015, guid: a4aa7ea73ae49b642a4ff7673a11ecba, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 14.24576
+      value: 14.739258
       objectReference: {fileID: 0}
     - target: {fileID: 2775195862071967015, guid: a4aa7ea73ae49b642a4ff7673a11ecba, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 16.499422
+      value: 16.53196
       objectReference: {fileID: 0}
     - target: {fileID: 2775195862071967015, guid: a4aa7ea73ae49b642a4ff7673a11ecba, type: 3}
       propertyPath: m_LocalPosition.z
@@ -20145,4 +20141,4 @@ SceneRoots:
   - {fileID: 903749467}
   - {fileID: 561895703}
   - {fileID: 563413802}
-  - {fileID: 1486481047}
+  - {fileID: 1493447210}

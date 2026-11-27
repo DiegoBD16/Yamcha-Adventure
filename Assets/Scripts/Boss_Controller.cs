@@ -4,7 +4,6 @@ using UnityEngine.UI;
 
 public class Boss_Controller : MonoBehaviour
 {
-    [Header("Estadísticas del Boss")]
     [SerializeField] private float vidaMaxima = 200f;
     private float vidaActual;
     [SerializeField] private float velocidadMovimiento = 3f;
@@ -13,20 +12,20 @@ public class Boss_Controller : MonoBehaviour
     [SerializeField] private float tiempoEsperaInicial = 5f; 
     [SerializeField] private float tiempoEntreAtaques = 3f; 
 
-    [Header("Referencias UI y Jugador")]
     [SerializeField] private Slider sliderVidaBoss; 
     private Transform jugador;
 
-    [Header("Al Morir")]
-    [SerializeField] private GameObject objetoAActivar; // <--- Arrastra aquí el GameObject que quieres activar y mover
+    [SerializeField] private GameObject objetoAActivar;
 
-    [Header("Audio (SFX)")]
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AudioClip clipAtaqueCorto;  
     [SerializeField] private AudioClip clipAtaqueLargo;  
     [SerializeField] private AudioClip clipDanio;        
 
-    [Header("Control Interno")]
+    [SerializeField] private GameObject prefabProyectil;
+    [SerializeField] private Transform puntoDisparo; 
+    private Vector2 direccionDisparoActual;          
+
     private Rigidbody2D cuerpo;
     private Animator animator;
     private SpriteRenderer spriteRenderer;
@@ -106,19 +105,19 @@ public class Boss_Controller : MonoBehaviour
         {
             DetenerMovimientoFisico();
             animator.SetBool("moviendose", false);
-            StartCoroutine(EjecutarAtaque("attack", 1.5f, clipAtaqueCorto)); 
+            StartCoroutine(EjecutarAtaque("attack", 1.5f, clipAtaqueCorto, false)); 
         }
         else if (distanciaAlJugador > distanciaMinimaAtaque && distanciaAlJugador <= distanciaCambioAtaque)
         {
-            PerseguirYAtacar("attack", 1.5f, clipAtaqueCorto);
+            PerseguirYAtacar("attack", 1.5f, clipAtaqueCorto, false);
         }
         else
         {
-            PerseguirYAtacar("longAttack", 2.0f, clipAtaqueLargo);
+            PerseguirYAtacar("longAttack", 2.0f, clipAtaqueLargo, true);
         }
     }
 
-    private void PerseguirYAtacar(string tipoAtaque, float duracionAnimacion, AudioClip clipSonido)
+    private void PerseguirYAtacar(string tipoAtaque, float duracionAnimacion, AudioClip clipSonido, bool esAtaqueLargo)
     {
         Vector2 direccion = (jugador.position - transform.position).normalized;
         cuerpo.linearVelocity = direccion * velocidadMovimiento;
@@ -129,7 +128,7 @@ public class Boss_Controller : MonoBehaviour
         {
             DetenerMovimientoFisico();
             animator.SetBool("moviendose", false);
-            StartCoroutine(EjecutarAtaque(tipoAtaque, duracionAnimacion, clipSonido));
+            StartCoroutine(EjecutarAtaque(tipoAtaque, duracionAnimacion, clipSonido, esAtaqueLargo));
         }
     }
 
@@ -162,11 +161,16 @@ public class Boss_Controller : MonoBehaviour
         }
     }
 
-    private IEnumerator EjecutarAtaque(string triggerAtaque, float duracion, AudioClip clipSonido)
+    private IEnumerator EjecutarAtaque(string triggerAtaque, float duracion, AudioClip clipSonido, bool esAtaqueLargo)
     {
         estaAtacando = true;
         DetenerMovimientoFisico();
         animator.SetBool("moviendose", false);
+
+        if (esAtaqueLargo && jugador != null)
+        {
+            direccionDisparoActual = (jugador.position - transform.position).normalized;
+        }
 
         animator.SetTrigger(triggerAtaque);
 
@@ -182,6 +186,31 @@ public class Boss_Controller : MonoBehaviour
         enCooldownAtaque = true;
         yield return new WaitForSeconds(tiempoEntreAtaques);
         enCooldownAtaque = false;
+    }
+
+    public void DispararProyectilDesdeAnimacion()
+    {
+        if (prefabProyectil != null)
+        {
+            Vector2 posicionSpawn = puntoDisparo != null ? (Vector2)puntoDisparo.position : (Vector2)transform.position;
+
+            if (puntoDisparo == null)
+            {
+                Debug.LogWarning("¡Atención! Falta asignar el 'Punto Disparo' en el Inspector del Boss_Controller.");
+            }
+
+            GameObject proyectilInstanciado = Instantiate(prefabProyectil, posicionSpawn, Quaternion.identity);
+            Boss_Projectile scriptProyectil = proyectilInstanciado.GetComponent<Boss_Projectile>();
+            
+            if (scriptProyectil != null)
+            {
+                scriptProyectil.Inicializar(direccionDisparoActual);
+            }
+        }
+        else
+        {
+            Debug.LogWarning("¡El prefab del proyectil de Ki no está asignado en el inspector del Boss!");
+        }
     }
 
     public void RecibirDanio()
@@ -231,7 +260,6 @@ public class Boss_Controller : MonoBehaviour
         cuerpo.simulated = false;
         animator.SetBool("moviendose", false);
 
-        // Si hay un objeto asignado, lo movemos a la posición del Boss y lo activamos
         if (objetoAActivar != null)
         {
             objetoAActivar.transform.position = transform.position;
@@ -241,7 +269,6 @@ public class Boss_Controller : MonoBehaviour
 
         Debug.Log("¡El Boss ha sido derrotado y el objeto ha sido activado en su posición!");
 
-        // Desactiva el Boss
         gameObject.SetActive(false); 
     }
 }

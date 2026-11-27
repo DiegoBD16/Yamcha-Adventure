@@ -1,0 +1,2081 @@
+fileFormatVersion: 2
+guid: e98751f54d7af2548900bdf50cbf80cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1740786788006712263
+    second: Ki_0
+  - first:
+      213: 1480012450564679736
+    second: Ki_1
+  - first:
+      213: -1259938792140022495
+    second: Ki_2
+  - first:
+      213: -5719730592602083490
+    second: Ki_3
+  - first:
+      213: -8520270569861910951
+    second: Ki_4
+  - first:
+      213: -7633211658318293962
+    second: Ki_5
+  - first:
+      213: 2287084901755025162
+    second: Ki_6
+  - first:
+      213: -2904460037323765700
+    second: Ki_7
+  - first:
+      213: 6745727448761655082
+    second: Ki_8
+  - first:
+      213: 4850877891222613066
+    second: Ki_9
+  - first:
+      213: -421607228837011346
+    second: Ki_10
+  - first:
+      213: -6846855390556725028
+    second: Ki_11
+  - first:
+      213: 7295265380612700963
+    second: Ki_12
+  - first:
+      213: -5049028794360742829
+    second: Ki_13
+  - first:
+      213: 4534107403253408117
+    second: Ki_14
+  - first:
+      213: -6203227277754922888
+    second: Ki_15
+  - first:
+      213: -2669172668021553719
+    second: Ki_16
+  - first:
+      213: -5480930756718180695
+    second: Ki_17
+  - first:
+      213: -3367140410514132998
+    second: Ki_18
+  - first:
+      213: 1943807866766325259
+    second: Ki_19
+  - first:
+      213: 6966863080356170314
+    second: Ki_20
+  - first:
+      213: -196532595026618054
+    second: Ki_21
+  - first:
+      213: -3601316528578643075
+    second: Ki_22
+  - first:
+      213: -9117875894631026654
+    second: Ki_23
+  - first:
+      213: -4966608629758472658
+    second: Ki_24
+  - first:
+      213: -6863718108811762911
+    second: Ki_25
+  - first:
+      213: 5444430950378653151
+    second: Ki_26
+  - first:
+      213: -6824329901612331427
+    second: Ki_27
+  - first:
+      213: -2468271956279669746
+    second: Ki_28
+  - first:
+      213: -3853953660707235341
+    second: Ki_29
+  - first:
+      213: 7292264003792310765
+    second: Ki_30
+  - first:
+      213: 3947810759846934655
+    second: Ki_31
+  - first:
+      213: 5628418093669203919
+    second: Ki_32
+  - first:
+      213: 2092804315885005514
+    second: Ki_33
+  - first:
+      213: -7937810414932529389
+    second: Ki_34
+  - first:
+      213: -2727627792661088140
+    second: Ki_35
+  - first:
+      213: 2616536101993257493
+    second: Ki_36
+  - first:
+      213: 870468262039935249
+    second: Ki_37
+  - first:
+      213: 482131984071950880
+    second: Ki_38
+  - first:
+      213: -7932364434594365398
+    second: Ki_39
+  - first:
+      213: 1040892854937860908
+    second: Ki_40
+  - first:
+      213: 7672060973618442840
+    second: Ki_41
+  - first:
+      213: 3689150568093953249
+    second: Ki_42
+  - first:
+      213: -3449333956772656513
+    second: Ki_43
+  - first:
+      213: 4953623040733938198
+    second: Ki_44
+  - first:
+      213: 1958802483657185987
+    second: Ki_45
+  - first:
+      213: 8576502165770135866
+    second: Ki_46
+  - first:
+      213: 4255642058709502394
+    second: Ki_47
+  - first:
+      213: 575861322898133547
+    second: Ki_48
+  - first:
+      213: -8537502059895120077
+    second: Ki_49
+  - first:
+      213: -7552376935609950141
+    second: Ki_50
+  - first:
+      213: -8436586314582463730
+    second: Ki_51
+  - first:
+      213: -4048172603431490118
+    second: Ki_52
+  - first:
+      213: -545813881830805366
+    second: Ki_53
+  - first:
+      213: -5796673228655552133
+    second: Ki_54
+  - first:
+      213: 8396342377534479428
+    second: Ki_55
+  - first:
+      213: -4089758823920069990
+    second: Ki_56
+  - first:
+      213: 8061166004669785833
+    second: Ki_57
+  - first:
+      213: 4649764094341687366
+    second: Ki_58
+  - first:
+      213: -7285671637927705865
+    second: Ki_59
+  - first:
+      213: 759099879945838820
+    second: Ki_60
+  - first:
+      213: 8432085822512330328
+    second: Ki_61
+  - first:
+      213: 2469043607826787871
+    second: Ki_62
+  - first:
+      213: -5960349609302506992
+    second: Ki_63
+  - first:
+      213: 6887675762867864885
+    second: Ki_64
+  - first:
+      213: -3722930148000303458
+    second: Ki_65
+  - first:
+      213: 5542689417815492317
+    second: Ki_66
+  - first:
+      213: 1663167537986434283
+    second: Ki_67
+  - first:
+      213: -6778158532886183659
+    second: Ki_68
+  - first:
+      213: 6565456586840715
+    second: Ki_69
+  - first:
+      213: 3294739951862301539
+    second: Ki_70
+  - first:
+      213: -151835747695381339
+    second: Ki_71
+  - first:
+      213: 6869807172262335559
+    second: Ki_72
+  - first:
+      213: -2117936095617125456
+    second: Ki_73
+  - first:
+      213: -6400299370165207192
+    second: Ki_74
+  - first:
+      213: -1993810917357653917
+    second: Ki_75
+  - first:
+      213: 8232656790519325939
+    second: Ki_76
+  - first:
+      213: -8621397107274870394
+    second: Ki_77
+  - first:
+      213: -7121820081678759347
+    second: Ki_78
+  - first:
+      213: 8341364077750366597
+    second: Ki_79
+  - first:
+      213: -9059093879820144642
+    second: Ki_80
+  - first:
+      213: -1683263328143409605
+    second: Ki_81
+  - first:
+      213: 8717568029505115831
+    second: Ki_82
+  - first:
+      213: 6134252761334395020
+    second: Ki_83
+  - first:
+      213: 5913055676515860090
+    second: Ki_84
+  - first:
+      213: -5839483451204801281
+    second: Ki_85
+  - first:
+      213: -3131921980140090204
+    second: Ki_86
+  - first:
+      213: 3031072059023484973
+    second: Ki_87
+  - first:
+      213: -3312647572924535037
+    second: Ki_88
+  - first:
+      213: 106255588917431086
+    second: Ki_89
+  - first:
+      213: -6119270082811346795
+    second: Ki_90
+  - first:
+      213: 4685779379271295580
+    second: Ki_91
+  - first:
+      213: 2371744602477477657
+    second: Ki_92
+  - first:
+      213: 7337352857307714176
+    second: Ki_93
+  - first:
+      213: -3870467254230030299
+    second: Ki_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ki_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1092
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93caa2fa3ab77d7e0800000000000000
+      internalID: -1740786788006712263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1081
+        width: 36
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838201b7b7f0a8410800000000000000
+      internalID: 1480012450564679736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_2
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1077
+        width: 32
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5116854, y: 0.46093568}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d52cf085cc38ee0800000000000000
+      internalID: -1259938792140022495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_8
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1095
+        width: 46
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f5a0fcf53ad9d50800000000000000
+      internalID: 6745727448761655082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_9
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1095
+        width: 49
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cae13bdb7c15340800000000000000
+      internalID: 4850877891222613066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_11
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 981
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0e5696c451bf0a0800000000000000
+      internalID: -6846855390556725028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_12
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 974
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bff91363dfd3560800000000000000
+      internalID: 7295265380612700963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_13
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 973
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cb86bff0f3ee9b0800000000000000
+      internalID: -5049028794360742829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_14
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 976
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571636819a26cee30800000000000000
+      internalID: 4534107403253408117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_15
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 976
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878876038a5b9e9a0800000000000000
+      internalID: -6203227277754922888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_16
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 969
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5c46ea99135fad0800000000000000
+      internalID: -2669172668021553719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_17
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 974
+        width: 51
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6cc471482dfe3b0800000000000000
+      internalID: -5480930756718180695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_18
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 875
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff2172f2a38541d0800000000000000
+      internalID: -3367140410514132998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_19
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 867
+        width: 29
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b067732c4fac9fa10800000000000000
+      internalID: 1943807866766325259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_20
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 864
+        width: 15
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ac96f3f054fa060800000000000000
+      internalID: 6966863080356170314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_21
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 879
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3917a665a6c54df0800000000000000
+      internalID: -196532595026618054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_22
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 901
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bb356a2bd850ec0800000000000000
+      internalID: -3601316528578643075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_23
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 873
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220bb62be2cc67180800000000000000
+      internalID: -9117875894631026654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_24
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 863
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e4bd4f3cf031bb0800000000000000
+      internalID: -4966608629758472658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_25
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 878
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123ebdddebc2fb0a0800000000000000
+      internalID: -6863718108811762911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_26
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 873
+        width: 65
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd546718a118e8b40800000000000000
+      internalID: 5444430950378653151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_27
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 767
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e02508c1c1b41a0800000000000000
+      internalID: -6824329901612331427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_28
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 765
+        width: 29
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c44e4bbbfeebdd0800000000000000
+      internalID: -2468271956279669746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_29
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 749
+        width: 22
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f99ab09091048ac0800000000000000
+      internalID: -3853953660707235341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_30
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 737
+        width: 49
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de19862b973533560800000000000000
+      internalID: 7292264003792310765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_31
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 735
+        width: 39
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78342d38f079c630800000000000000
+      internalID: 3947810759846934655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_32
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 25
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfb8808f682c1e40800000000000000
+      internalID: 5628418093669203919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_33
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 642
+        width: 76
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acaeab8ef622b0d10800000000000000
+      internalID: 2092804315885005514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_38
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 762
+        width: 97
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022867d2c70e0b600800000000000000
+      internalID: 482131984071950880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_39
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 765
+        width: 100
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a208f0ff2949ae190800000000000000
+      internalID: -7932364434594365398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_40
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 656
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b30d3698ef17e00800000000000000
+      internalID: 1040892854937860908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_41
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 656
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8523aa3aec2a87a60800000000000000
+      internalID: 7672060973618442840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_42
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 657
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ecab2e45ee723330800000000000000
+      internalID: 3689150568093953249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_43
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 649
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a8fdaaa018120d0800000000000000
+      internalID: -3449333956772656513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_46
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 651
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39e81e874bd50770800000000000000
+      internalID: 8576502165770135866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_51
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 572
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0be36222793bea80800000000000000
+      internalID: -8436586314582463730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_52
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 561
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd6ffe177002d7c0800000000000000
+      internalID: -4048172603431490118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_53
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 559
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a807ff39a21ec68f0800000000000000
+      internalID: -545813881830805366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_54
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 585
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7918fe19641e8fa0800000000000000
+      internalID: -5796673228655552133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_55
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 574
+        width: 35
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c508918ecc58470800000000000000
+      internalID: 8396342377534479428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_56
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 566
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a929933a4024e37c0800000000000000
+      internalID: -4089758823920069990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_57
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 575
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e62cc775c30fdf60800000000000000
+      internalID: 8061166004669785833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_58
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 479
+        width: 39
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6482a9ceec7478040800000000000000
+      internalID: 4649764094341687366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_59
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 466
+        width: 49
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f24e271f3814ea90800000000000000
+      internalID: -7285671637927705865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_60
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 474
+        width: 59
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0a635a15dd88a00800000000000000
+      internalID: 759099879945838820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_61
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 464
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85674766169c40570800000000000000
+      internalID: 8432085822512330328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_62
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 463
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ee67b641ec34220800000000000000
+      internalID: 2469043607826787871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_63
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 465
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012c2601c95984da0800000000000000
+      internalID: -5960349609302506992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_64
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 464
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5358ec52d90f59f50800000000000000
+      internalID: 6887675762867864885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_65
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 461
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9679dc51ce755cc0800000000000000
+      internalID: -3722930148000303458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_66
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 443
+        width: 47
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd68539b8a69bec40800000000000000
+      internalID: 5542689417815492317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_67
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 444
+        width: 61
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be474af5012c41710800000000000000
+      internalID: 1663167537986434283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_68
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 443
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51149000ab42fe1a0800000000000000
+      internalID: -6778158532886183659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_69
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 418
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a95ab7f33571000800000000000000
+      internalID: 6565456586840715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_70
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 417
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3634a0aa78449bd20800000000000000
+      internalID: 3294739951862301539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_71
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 422
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a43962213294edf0800000000000000
+      internalID: -151835747695381339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_72
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 418
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7449022b935765f50800000000000000
+      internalID: 6869807172262335559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_73
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 426
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b373c3a7549b92e0800000000000000
+      internalID: -2117936095617125456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_74
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 420
+        width: 47
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f752112a19d27a0800000000000000
+      internalID: -6400299370165207192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_75
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 416
+        width: 61
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360f999c88f8454e0800000000000000
+      internalID: -1993810917357653917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_76
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 413
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4ac948bb5404270800000000000000
+      internalID: 8232656790519325939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_77
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 245
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6811d415205aa5880800000000000000
+      internalID: -8621397107274870394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_78
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 245
+        width: 126
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a4b456e563a2d90800000000000000
+      internalID: -7121820081678759347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_79
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 242
+        width: 124
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581b38c2f6a72c370800000000000000
+      internalID: 8341364077750366597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_80
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 138
+        width: 86
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effa76a0d12a74280800000000000000
+      internalID: -9059093879820144642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_81
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 138
+        width: 85
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ef19edbe8d3a8e0800000000000000
+      internalID: -1683263328143409605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_82
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 138
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b654f76fe50bf870800000000000000
+      internalID: 8717568029505115831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_85
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 138
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc6a237dbcf5fea0800000000000000
+      internalID: -5839483451204801281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_86
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 38
+        width: 68
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac038d7d8d2984d0800000000000000
+      internalID: -3131921980140090204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_90
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 35
+        width: 60
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590ca5de74cf31ba0800000000000000
+      internalID: -6119270082811346795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_91
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 31
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52e055e48b370140800000000000000
+      internalID: 4685779379271295580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ki_92
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 33
+        width: 60
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fbe9066212ae020800000000000000
+      internalID: 2371744602477477657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b9b051bc34811b3478f97e46a9e6fb8f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ki_0: -1740786788006712263
+      Ki_1: 1480012450564679736
+      Ki_10: -421607228837011346
+      Ki_11: -6846855390556725028
+      Ki_12: 7295265380612700963
+      Ki_13: -5049028794360742829
+      Ki_14: 4534107403253408117
+      Ki_15: -6203227277754922888
+      Ki_16: -2669172668021553719
+      Ki_17: -5480930756718180695
+      Ki_18: -3367140410514132998
+      Ki_19: 1943807866766325259
+      Ki_2: -1259938792140022495
+      Ki_20: 6966863080356170314
+      Ki_21: -196532595026618054
+      Ki_22: -3601316528578643075
+      Ki_23: -9117875894631026654
+      Ki_24: -4966608629758472658
+      Ki_25: -6863718108811762911
+      Ki_26: 5444430950378653151
+      Ki_27: -6824329901612331427
+      Ki_28: -2468271956279669746
+      Ki_29: -3853953660707235341
+      Ki_3: -5719730592602083490
+      Ki_30: 7292264003792310765
+      Ki_31: 3947810759846934655
+      Ki_32: 5628418093669203919
+      Ki_33: 2092804315885005514
+      Ki_34: -7937810414932529389
+      Ki_35: -2727627792661088140
+      Ki_36: 2616536101993257493
+      Ki_37: 870468262039935249
+      Ki_38: 482131984071950880
+      Ki_39: -7932364434594365398
+      Ki_4: -8520270569861910951
+      Ki_40: 1040892854937860908
+      Ki_41: 7672060973618442840
+      Ki_42: 3689150568093953249
+      Ki_43: -3449333956772656513
+      Ki_44: 4953623040733938198
+      Ki_45: 1958802483657185987
+      Ki_46: 8576502165770135866
+      Ki_47: 4255642058709502394
+      Ki_48: 575861322898133547
+      Ki_49: -8537502059895120077
+      Ki_5: -7633211658318293962
+      Ki_50: -7552376935609950141
+      Ki_51: -8436586314582463730
+      Ki_52: -4048172603431490118
+      Ki_53: -545813881830805366
+      Ki_54: -5796673228655552133
+      Ki_55: 8396342377534479428
+      Ki_56: -4089758823920069990
+      Ki_57: 8061166004669785833
+      Ki_58: 4649764094341687366
+      Ki_59: -7285671637927705865
+      Ki_6: 2287084901755025162
+      Ki_60: 759099879945838820
+      Ki_61: 8432085822512330328
+      Ki_62: 2469043607826787871
+      Ki_63: -5960349609302506992
+      Ki_64: 6887675762867864885
+      Ki_65: -3722930148000303458
+      Ki_66: 5542689417815492317
+      Ki_67: 1663167537986434283
+      Ki_68: -6778158532886183659
+      Ki_69: 6565456586840715
+      Ki_7: -2904460037323765700
+      Ki_70: 3294739951862301539
+      Ki_71: -151835747695381339
+      Ki_72: 6869807172262335559
+      Ki_73: -2117936095617125456
+      Ki_74: -6400299370165207192
+      Ki_75: -1993810917357653917
+      Ki_76: 8232656790519325939
+      Ki_77: -8621397107274870394
+      Ki_78: -7121820081678759347
+      Ki_79: 8341364077750366597
+      Ki_8: 6745727448761655082
+      Ki_80: -9059093879820144642
+      Ki_81: -1683263328143409605
+      Ki_82: 8717568029505115831
+      Ki_83: 6134252761334395020
+      Ki_84: 5913055676515860090
+      Ki_85: -5839483451204801281
+      Ki_86: -3131921980140090204
+      Ki_87: 3031072059023484973
+      Ki_88: -3312647572924535037
+      Ki_89: 106255588917431086
+      Ki_9: 4850877891222613066
+      Ki_90: -6119270082811346795
+      Ki_91: 4685779379271295580
+      Ki_92: 2371744602477477657
+      Ki_93: 7337352857307714176
+      Ki_94: -3870467254230030299
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

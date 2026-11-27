@@ -17,7 +17,6 @@ public class Boss_Attack_Sensor : MonoBehaviour
 
         if (jugador != null)
         {
-            // Llama a la función de daño del jugador cuando el golpe del boss impacte
             jugador.RecibirDanio();
         }
     }

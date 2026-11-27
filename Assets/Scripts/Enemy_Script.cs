@@ -1,6 +1,6 @@
 using UnityEngine;
 using System.Collections;
-using TMPro; // Asegúrate de tener esto si usas TextMeshPro para la UI
+using TMPro; 
 
 public class Enemy_Controller : MonoBehaviour
 {
@@ -19,15 +19,11 @@ public class Enemy_Controller : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     [SerializeField] private AudioClip clipDanio1; 
     [SerializeField] private AudioClip clipDanio2;
+    [SerializeField] private AudioClip clipAtaque;
 
-    // --- NUEVO: Puntuación ---
-    [Header("Puntuación")]
     [SerializeField] private int puntosAlMorir = 100;
-    // Puedes arrastrar aquí el componente TextMeshProUGUI desde el Inspector, 
-    // o dejarlo vacío si usas un GameManager global que gestione la puntuación.
-    public static int puntuacionTotal = 0; // Tu variable actual
+    public static int puntuacionTotal = 0; 
 
-    // Esto se ejecuta automáticamente justo antes de que cargue cualquier escena al dar a Play
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     private static void ResetearPuntuacionAlIniciar()
     {
@@ -57,7 +53,6 @@ public class Enemy_Controller : MonoBehaviour
             jugador = objJugador.transform;
         }
 
-        // Si no asignaste el texto a mano, intenta buscarlo por etiqueta en la UI
         if (textoPuntuacionUI == null)
         {
             GameObject objTexto = GameObject.FindWithTag("TextoPuntuacion");
@@ -135,6 +130,12 @@ public class Enemy_Controller : MonoBehaviour
         animator.SetBool("Bajando", false);
         animator.SetBool("left", spriteRenderer.flipX);
         animator.SetTrigger("Atacando"); 
+
+        if (clipAtaque != null)
+        {
+            AudioSource.PlayClipAtPoint(clipAtaque, cuerpo.transform.position);
+        }
+
         yield return new WaitForSeconds(2.08f);
         estaAtacandoCooldown = false;
     }

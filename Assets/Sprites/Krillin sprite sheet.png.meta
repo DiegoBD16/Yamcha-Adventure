@@ -1623,8 +1623,8 @@ TextureImporter:
       name: Krillin sprite sheet_94
       rect:
         serializedVersion: 2
-        x: 204
-        y: 435
+        x: 202
+        y: 436
         width: 46
         height: 40
       alignment: 0
@@ -1825,8 +1825,8 @@ TextureImporter:
         y: 320
         width: 112
         height: 42
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.21267264, y: 0.53648597}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1847,8 +1847,8 @@ TextureImporter:
         y: 271
         width: 126
         height: 41
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.1878415, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1865,12 +1865,12 @@ TextureImporter:
       name: Krillin sprite sheet_113
       rect:
         serializedVersion: 2
-        x: 200
+        x: 198
         y: 224
-        width: 167
+        width: 169
         height: 41
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.15543343, y: 0.43770617}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1891,8 +1891,8 @@ TextureImporter:
         y: 166
         width: 198
         height: 42
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.12334612, y: 0.49999928}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1909,12 +1909,12 @@ TextureImporter:
       name: Krillin sprite sheet_115
       rect:
         serializedVersion: 2
-        x: 198
+        x: 197
         y: 117
         width: 238
         height: 41
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.100799814, y: 0.5249169}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1931,12 +1931,12 @@ TextureImporter:
       name: Krillin sprite sheet_116
       rect:
         serializedVersion: 2
-        x: 196
+        x: 195
         y: 69
         width: 293
         height: 41
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.08682366, y: 0.49999982}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

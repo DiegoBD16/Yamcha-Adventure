@@ -16,12 +16,10 @@ public class Player_Script : MonoBehaviour
     private bool estaMuerto = false;
     private bool puedeMoverse = false;
 
-    [Header("Configuración Inicial")]
     [SerializeField] private float tiempoEsperaInicial = 3f;
 
     [SerializeField] private Slider barraSalud; 
 
-    [Header("Audio")]
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AudioClip clipAtaque;
 
@@ -31,7 +29,6 @@ public class Player_Script : MonoBehaviour
         cuerpo = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
 
-        // Comprobamos el nombre exacto de la escena actual
         string nombreEscena = SceneManager.GetActiveScene().name;
         if (nombreEscena == "Nivel 1" || nombreEscena == "Nivel 2")
         {
@@ -108,11 +105,10 @@ public class Player_Script : MonoBehaviour
         esInvulnerable = true;
         animator.SetBool("danio", true);
         float tiempoTranscurrido = 0f;
-        while (tiempoTranscurrido < 2f)
+        while (tiempoTranscurrido < 1f)
         {
-            spriteRenderer.enabled = !spriteRenderer.enabled;
-            yield return new WaitForSeconds(0.15f);
-            tiempoTranscurrido += 0.15f;
+            yield return new WaitForSeconds(0.2f);
+            tiempoTranscurrido += 0.2f;
         }
         esInvulnerable = false;
         animator.SetBool("danio", false);
