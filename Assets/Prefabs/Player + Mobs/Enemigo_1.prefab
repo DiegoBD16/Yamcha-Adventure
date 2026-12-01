@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3874064261339235512}
   - component: {fileID: 6633335493284593144}
   - component: {fileID: 5768638500522525216}
-  m_Layer: 6
+  m_Layer: 8
   m_Name: attack_sensor
   m_TagString: Untagged
   m_Icon: {fileID: 0}

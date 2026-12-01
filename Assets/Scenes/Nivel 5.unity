@@ -520,7 +520,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 9f14b5cc9f1ba5140aec2cb647435b8d, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.3
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -1936,7 +1936,7 @@ MonoBehaviour:
   audioSource: {fileID: 857737235}
   clipAtaqueCorto: {fileID: 8300000, guid: b77b2e75f29179c47b18782a20b6eef8, type: 3}
   clipAtaqueLargo: {fileID: 8300000, guid: 3cdcccd584463794b9fc74beae501d5a, type: 3}
-  clipDanio: {fileID: 0}
+  clipDanio: {fileID: 8300000, guid: e1b7ed63de3c7964c94b01566f4368b0, type: 3}
   prefabProyectil: {fileID: 3746036701022774897, guid: 994dd506bf396754cb5c0cd6b9472ecf, type: 3}
   puntoDisparo: {fileID: 0}
 --- !u!82 &857737235

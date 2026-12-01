@@ -22,6 +22,8 @@ public class Player_Script : MonoBehaviour
 
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AudioClip clipAtaque;
+    [SerializeField] private AudioClip clipDanio;
+    [SerializeField] private AudioClip clipMuerte;
 
     void Start()
     {
@@ -76,6 +78,12 @@ public class Player_Script : MonoBehaviour
     {
         if (esInvulnerable || estaMuerto) return;
         barraSalud.value -= 25f;
+
+        if (audioSource != null && clipDanio != null)
+        {
+            audioSource.PlayOneShot(clipDanio);
+        }
+
         if (barraSalud.value <= 0f)
         {
             Morir();
@@ -91,6 +99,12 @@ public class Player_Script : MonoBehaviour
         estaMuerto = true;
         cuerpo.linearVelocity = Vector2.zero; 
         animator.SetTrigger("muerto"); 
+
+        if (audioSource != null && clipMuerte != null)
+        {
+            audioSource.PlayOneShot(clipMuerte);
+        }
+
         StartCoroutine(EsperarMuerteYCambiarEscena(1f));
     }
 
